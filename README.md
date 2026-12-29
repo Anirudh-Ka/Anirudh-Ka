@@ -2,7 +2,7 @@
 <p align="center">RL post-training against rewards you can only measure, not differentiate.</p>
 
 <p align="center">
-  <img src="assets/betta.gif" alt="A pixel-art betta fish swimming in a planted tank" width="100%">
+  <img src="assets/betta.gif" alt="A pixel-art betta fish swimming in a planted tank" width="560">
 </p>
 
 <p align="center">
