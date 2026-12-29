@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Anirudh Katupilla">
+  <rect width="1200" height="300" fill="#0b0b0d"/>
+  <!-- grid -->
+  <g stroke="#ecebe3" stroke-opacity="0.07">
+    <path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200"/>
+    <path d="M100 0V300M200 0V300M300 0V300M400 0V300M500 0V300M600 0V300M700 0V300M800 0V300M900 0V300M1000 0V300M1100 0V300"/>
+  </g>
+  <!-- corner marks -->
+  <g fill="#ecebe3" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="18" opacity="0.6">
+    <text x="22" y="34">+</text><text x="1166" y="34">+</text><text x="22" y="286">+</text><text x="1166" y="286">+</text>
+  </g>
+  <!-- tag -->
+  <rect x="60" y="54" width="14" height="14" fill="#d4ff00"/>
+  <text x="84" y="66" fill="#d4ff00" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" letter-spacing="4">// DOSSIER</text>
+  <!-- name -->
+  <text x="60" y="150" fill="#ecebe3" font-family="'Arial Black', Arial, Helvetica, sans-serif" font-weight="900" font-size="72" letter-spacing="-1">ANIRUDH KATUPILLA</text>
+  <!-- role line -->
+  <text x="60" y="198" fill="#d4ff00" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="20">&gt; RL post-training against rewards you can only measure, not differentiate</text>
+  <!-- status -->
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" fill="#ecebe3" opacity="0.75">
+    <text x="60" y="250">M.S. APPLIED ML · UNIVERSITY OF MARYLAND · MAY 2027</text>
+    <text x="1140" y="250" text-anchor="end">● OPEN TO RESEARCH &amp; POST-TRAINING ROLES</text>
+  </g>
+  <!-- lime bar -->
+  <rect x="0" y="292" width="1200" height="8" fill="#d4ff00"/>
+</svg>
