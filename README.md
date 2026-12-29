@@ -2,14 +2,14 @@
 <p align="center">RL post-training against rewards you can only measure, not differentiate.</p>
 
 <p align="center">
-  <img src="assets/betta.gif" alt="A pixel-art betta fish swimming in a square tank with plants" width="320">
+  <img src="assets/betta.gif" alt="A pixel-art betta fish swimming in a planted tank" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://anirudh-ka.github.io"><img src="https://img.shields.io/badge/portfolio-anirudh--ka.github.io-d4ff00?style=flat-square&labelColor=0b0b0d" alt="portfolio"></a>
-  <a href="https://arxiv.org/abs/2607.09886"><img src="https://img.shields.io/badge/arXiv-2607.09886-d4ff00?style=flat-square&labelColor=0b0b0d" alt="arXiv"></a>
-  <a href="https://linkedin.com/in/anirudh-katupilla"><img src="https://img.shields.io/badge/linkedin-anirudh--katupilla-d4ff00?style=flat-square&labelColor=0b0b0d" alt="LinkedIn"></a>
-  <a href="mailto:anirudhkoff@gmail.com"><img src="https://img.shields.io/badge/email-anirudhkoff%40gmail.com-d4ff00?style=flat-square&labelColor=0b0b0d" alt="email"></a>
+  <a href="https://anirudh-ka.github.io"><img src="https://img.shields.io/badge/portfolio-anirudh--ka.github.io-60deec?style=flat-square&labelColor=161a22" alt="portfolio"></a>
+  <a href="https://arxiv.org/abs/2607.09886"><img src="https://img.shields.io/badge/arXiv-2607.09886-60deec?style=flat-square&labelColor=161a22" alt="arXiv"></a>
+  <a href="https://linkedin.com/in/anirudh-katupilla"><img src="https://img.shields.io/badge/linkedin-anirudh--katupilla-60deec?style=flat-square&labelColor=161a22" alt="LinkedIn"></a>
+  <a href="mailto:anirudhkoff@gmail.com"><img src="https://img.shields.io/badge/email-anirudhkoff%40gmail.com-60deec?style=flat-square&labelColor=161a22" alt="email"></a>
 </p>
 
 ### About
@@ -17,15 +17,6 @@
 I post-train small models with reinforcement learning against rewards that come out of a tool, not a gradient: a hidden test suite the policy never sees, an LLM judge scoring honesty under a regression penalty, a fixed training budget. Most of the work is on the reward and the controls around it: keeping it out of the policy's reach, cheap to evaluate, faithful to the task, and compared against the simplest baseline at equal budget.
 
 M.S. in Applied Machine Learning at the University of Maryland (May 2027). Teaching assistant for the graduate reinforcement learning course. Co-author of a nonparametric Bayesian inverse RL preprint on arXiv. Kaggle silver medalist.
-
-### Numbers
-
-| Figure | Where it comes from |
-|:--|:--|
-| **29.1% → 71.2%** | held-out solve rate after post-training Qwen2.5-0.5B on an execution-verified reward |
-| **ARI 1.000** | reward clusters recovered by Bayesian inverse RL, against 0.000 for MaxEnt IRL |
-| **4.79×** | speedup of the data-parallel Gibbs sampler at 8 workers on a SLURM cluster |
-| **Top 3%** | Kaggle silver, RSNA knee MRI: 182nd of about 6,300 teams, 28th on efficiency |
 
 ### Projects
 
