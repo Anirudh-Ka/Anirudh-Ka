@@ -2,7 +2,7 @@
 <p align="center">RL post-training against rewards you can only measure, not differentiate.</p>
 
 <p align="center">
-  <img src="assets/betta.gif" alt="A pixel-art betta fish swimming, with a small snail creeping along the sand, past a bouldering wall, a guitar, a camera, books and a dumbbell" width="100%">
+  <img src="assets/marine.gif" alt="Pixel-art armoured marine giving a thumbs-up with a betta fish hologram in his palm, beside the name Anirudh Katupilla and the line RL for LLMs" width="100%">
 </p>
 
 <p align="center">
